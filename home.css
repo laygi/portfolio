@@ -1,0 +1,83 @@
+@font-face {
+  font-family: "Archivo Black";
+  src: url("fonts/archivo-black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  src: url("fonts/courier-prime-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Loaded by the museum entrance only. */
+:root {
+  --page-gutter: 16px;
+  --sans: "Helvetica Neue", Helvetica, Arial, "PingFang TC", "Noto Sans TC", sans-serif;
+  --display: "Archivo Black", "Arial Black", var(--sans);
+  --mono: "Courier Prime", "Courier New", "PingFang TC", monospace;
+}
+
+body { font: 1rem/1.55 var(--sans); }
+.wrap { width: calc(100% - var(--page-gutter) * 2); }
+
+h1, h2, h3, .room h3, .curator h2 {
+  font-family: var(--display);
+  font-weight: 900;
+  line-height: 1.03;
+  letter-spacing: -.045em;
+}
+:is(h1, h2, h3):lang(en) { text-transform: uppercase; }
+h2 { font-size: clamp(2.25rem, 5.5vw, 5.15rem); }
+.room h3 { font-size: clamp(1.5rem, 2.7vw, 2.4rem); }
+
+nav a {
+  font: 700 .875rem/1.25 var(--mono);
+  text-transform: uppercase;
+}
+nav a[aria-current="page"] { font-weight: 700; }
+
+.hero {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(.85rem, 1.7vw, 1.55rem) clamp(1rem, 3vw, 3rem);
+  padding-block: clamp(1.45rem, 3.2vw, 3rem) clamp(2.25rem, 4.5vw, 4.5rem);
+}
+.hero-masthead { grid-column: 1 / -1; min-width: 0; }
+.hero h1 {
+  margin-block: .55rem 0;
+  font-size: clamp(2.25rem, 18vw, 34rem);
+  line-height: .88;
+  letter-spacing: -.052em;
+  white-space: nowrap;
+}
+.hero-copy { align-self: start; padding-top: clamp(.3rem, 2vw, 2rem); }
+.hero-subtitle { font: 900 clamp(1.35rem, 3.1vw, 3rem)/1.15 var(--display); letter-spacing: -.035em; }
+.hero-intro { margin-top: .7rem; max-width: 38ch; font-size: clamp(1rem, 1.5vw, 1.2rem); }
+
+.eyebrow, .eyebrow:lang(en), .ticket-label, .ticket-caption, .room-kind, summary, .footer-base {
+  font: 700 .875rem/1.35 var(--mono);
+}
+.eyebrow, .room-kind { text-transform: uppercase; }
+.eyebrow { letter-spacing: .095em; }
+.ticket-label { letter-spacing: .09em; }
+.room-kind { letter-spacing: .04em; }
+
+.curator { grid-template-columns: minmax(7rem, 14rem) minmax(0, 1fr); }
+.curator p:not(.eyebrow) { max-width: 55ch; }
+.curator-frame { font: 700 clamp(2rem, 4vw, 3.1rem)/1 var(--mono); }
+
+@media (max-width: 52rem) {
+  .ticket-label { letter-spacing: .045em; }
+}
+@media (max-width: 43rem) {
+  :root { --page-gutter: 8px; }
+  .hero { grid-template-columns: 1fr; gap: 1.15rem; }
+  .scene-orbit { transform: rotate(-22deg) scaleX(1.1); }
+}
+@media (max-width: 26rem) {
+  .curator { grid-template-columns: 1fr; }
+}
