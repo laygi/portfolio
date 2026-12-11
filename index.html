@@ -8,25 +8,40 @@
   <title>Lily Mind｜Lily Chen 的腦內博物館</title>
   <link rel="icon" href="mark.svg?v=lily-mind" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=wordmark">
-  <link rel="stylesheet" href="home.css?v=archive-type">
+  <link rel="stylesheet" href="home.css?v=menu">
+  <script src="home-menu.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到主要內容</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top" aria-label="Lily Mind，回到入口">
-        <img src="lily-mind-logo.svg" width="200" height="39" alt="">
+        <img src="lily-mind-logo-blue.svg" width="200" height="39" alt="">
       </a>
-      <nav aria-label="主要導覽">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="work.html">My Work</a>
+      <button class="menu-button menu-open" type="button" aria-label="開啟選單" aria-haspopup="dialog" aria-controls="home-menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="home-menu" id="home-menu" aria-labelledby="home-menu-label">
+    <div class="menu-sheet">
+      <div class="menu-bar">
+        <p id="home-menu-label">館內導覽</p>
+        <button class="menu-button menu-close" type="button" aria-label="關閉選單" autofocus>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <nav class="menu-links" aria-label="主要導覽">
+        <a href="#top" aria-current="page" lang="en">Home</a>
+        <a href="work.html" lang="en">My Work</a>
         <a href="side-projects.html">小好玩</a>
         <a href="collection.html">藏館</a>
         <a href="contact.html">聯絡我</a>
-        <a href="about.html">About Lily</a>
+        <a href="about.html" lang="en">About Lily</a>
       </nav>
     </div>
-  </header>
+  </dialog>
 
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="entrance-title">
