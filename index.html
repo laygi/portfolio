@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#f6efe1">
   <title>Lily Mind｜Lily Chen 的腦內博物館</title>
   <link rel="icon" href="mark.svg?v=lily-mind" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=lily-mind">
+  <link rel="stylesheet" href="style.css?v=museum-pages">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">跳到主要內容</a>
@@ -18,9 +18,12 @@
         <span lang="en">Lily Mind</span>
       </a>
       <nav aria-label="主要導覽">
-        <a href="#work">展室</a>
-        <a href="#about">館長</a>
-        <a href="#contact">聯絡</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="work.html">My Work</a>
+        <a href="side-projects.html">小好玩</a>
+        <a href="collection.html">藏館</a>
+        <a href="contact.html">聯絡我</a>
+        <a href="about.html">About Lily</a>
       </nav>
     </div>
   </header>
@@ -34,7 +37,7 @@
         <p class="hero-intro">這裡收著我做過的設計、畫過的畫，還有幾件暫時不知道該怎麼分類的東西。</p>
         <div class="hero-actions">
           <a class="button" href="#work">進館逛逛</a>
-          <a class="text-link" href="#about">認識館長</a>
+          <a class="text-link" href="about.html">認識館長</a>
         </div>
       </div>
 
@@ -82,16 +85,16 @@
 
       <div class="room-grid">
         <article class="room room-film">
-          <a class="room-art" href="https://laygi.github.io/i-saw/design-system/" aria-label="查看 I SAW 設計系統">
+          <a class="room-art" href="side-projects.html" aria-label="進入小好玩，查看 I SAW">
             <span class="film-reel" aria-hidden="true">
               <span class="placeholder"></span><span class="placeholder"></span>
             </span>
           </a>
           <div class="room-label">
-            <p class="room-kind">網頁設計・設計系統</p>
+            <p class="room-kind">小好玩 · Side Projects</p>
             <h3>日常放映室</h3>
             <p><span lang="en">I SAW</span> 把日常片段做成有紙感的底片藝廊。</p>
-            <a class="text-link" href="https://laygi.github.io/i-saw/design-system/">查看設計系統</a>
+            <a class="text-link" href="side-projects.html">進入小好玩</a>
             <details>
               <summary>館長手記</summary>
               <p>有些日子沒發生什麼大事，也值得留一格底片。</p>
@@ -100,7 +103,7 @@
         </article>
 
         <article class="room room-treary">
-          <a class="room-art" href="https://laygs.webflow.io/treary" aria-label="查看 Treary 專案">
+          <a class="room-art" href="work.html" aria-label="進入 My Work，查看 Treary">
             <span class="cabinet" aria-hidden="true">
               <span class="cabinet-pane"><i class="star"></i></span>
               <span class="cabinet-pane"><i class="cabinet-moon"></i></span>
@@ -108,10 +111,10 @@
             </span>
           </a>
           <div class="room-label">
-            <p class="room-kind">美術設計・插畫</p>
+            <p class="room-kind" lang="en">My Work</p>
             <h3>珍物收藏館</h3>
             <p>為目標管理 App <span lang="en">Treary</span> 設計美術風格與角色插畫。</p>
-            <a class="text-link" href="https://laygs.webflow.io/treary">查看專案</a>
+            <a class="text-link" href="work.html">看我的作品</a>
             <details>
               <summary>館長手記</summary>
               <p>如果一個想完成的願望可以放進抽屜，它會長什麼樣子？</p>
@@ -120,19 +123,16 @@
         </article>
 
         <article id="gallery" class="room room-specimen">
-          <div class="room-art" aria-hidden="true">
-            <span class="specimen-sheet specimen-back"><span class="placeholder"></span></span>
-            <span class="specimen-sheet specimen-front"><span class="specimen-shape"><i></i><i></i></span></span>
-            <span class="specimen-tag">分類未定</span>
-          </div>
+          <a class="room-art" href="collection.html" aria-label="進入藏館">
+            <span class="specimen-sheet specimen-back" aria-hidden="true"><span class="placeholder"></span></span>
+            <span class="specimen-sheet specimen-front" aria-hidden="true"><span class="specimen-shape"><i></i><i></i></span></span>
+            <span class="specimen-tag" aria-hidden="true">分類未定</span>
+          </a>
           <div class="room-label">
-            <p class="room-kind">視覺設計・插畫</p>
+            <p class="room-kind">藏館 · The Collection</p>
             <h3>奇怪標本櫃</h3>
-            <p>畫過的角色、試過的風格，和一些一時興起做出來的東西。</p>
-            <div class="room-links">
-              <a class="text-link" href="https://laygs.webflow.io/graphdesign">看視覺設計</a>
-              <a class="text-link" href="https://laygs.webflow.io/illustration">看插畫</a>
-            </div>
+            <p>選品、單張插畫和設計片段，擺在同一個櫃子裡。</p>
+            <a class="text-link" href="collection.html">逛藏館</a>
             <details>
               <summary>館長手記</summary>
               <p>有幾件還沒取好名字，先跟它們打個招呼吧。</p>
@@ -140,7 +140,6 @@
           </div>
         </article>
       </div>
-      <p class="archive-link"><a class="text-link" href="https://laygs.webflow.io/work">查看完整專案列表</a></p>
     </section>
 
     <section id="about" class="section curator" aria-labelledby="curator-title">
@@ -149,7 +148,7 @@
         <p class="eyebrow">關於館長</p>
         <h2 id="curator-title" lang="en">Lily Chen</h2>
         <p>我做視覺設計、插畫和網頁設計。我喜歡先弄懂一件事，再替它找到適合的樣子。這座博物館收著那些做好的作品，也收著我一路試過的點子。</p>
-        <a class="text-link" href="https://drive.google.com/file/d/1mHI3sqYrQ9Zz3ig6Fbix0iVODiIZay4_/view?usp=share_link">查看履歷</a>
+        <a class="text-link" href="about.html">更多關於 Lily</a>
       </div>
     </section>
   </main>
@@ -160,7 +159,7 @@
         <h2>寫信給館長</h2>
         <div>
           <p>有想一起做的設計，歡迎來信。</p>
-          <a class="text-link" href="mailto:j930179@gmail.com?subject=Hello%20Lily">j930179@gmail.com</a>
+          <a class="text-link" href="contact.html">聯絡我</a>
         </div>
       </div>
       <div class="footer-base"><span lang="en">Lily Mind · Lily Chen</span><a class="text-link" href="#top">回到入口</a></div>
