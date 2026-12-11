@@ -18,9 +18,18 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  background: var(--paper) radial-gradient(#73544216 .55px, transparent .8px) 0 0 / 5px 5px;
+  isolation: isolate;
+  background: var(--paper);
   color: var(--ink);
   font: 1rem/1.7 var(--sans);
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("plaster-wall.webp") center / cover no-repeat;
 }
 h1, h2, h3, p { margin: 0; }
 main, section, article, footer { scroll-margin-block-start: 1.5rem; }
