@@ -98,11 +98,9 @@ html:has(.home-menu[open]) { overflow: hidden; }
 .menu-bar {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   min-height: 3.75rem;
   flex-shrink: 0;
-  font: 700 .875rem/1.35 var(--mono);
-  letter-spacing: .1em;
 }
 .menu-links {
   display: flex;
